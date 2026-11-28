@@ -1087,9 +1087,38 @@
    "headlines": 62,
    "ts": 1795860838,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'hack': Binance founder suggests security complacency before $6.3bn hack - The National",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.33,
+      "range_vs_typical": 1.9,
+      "worst_1h_pct": -0.56,
+      "hours_checked": 8.25
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.57,
+      "range_vs_typical": 2.5,
+      "worst_1h_pct": -0.57,
+      "hours_checked": 8.25
+     }
+    }
+   },
+   "headlines": 65,
+   "ts": 1795890313,
+   "action": null
   }
  ],
  "finished": false,
- "updated": 1795860838,
+ "updated": 1795890313,
  "news_block_until": 1795827156
 }

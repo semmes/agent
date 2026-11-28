@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2026-11-28 05:13 EST. Simulated money only.
+Updated 2026-11-28 13:25 EST. Simulated money only.
 
 **Status:** Flat, waiting for a setup.
 
@@ -28,8 +28,8 @@ Updated 2026-11-28 05:13 EST. Simulated money only.
 
 ## Latest news checks
 
+- 11-28 13:25: high / bearish (warning not confirmed by price): Keyword 'hack': Binance founder suggests security complacency before $6.3bn hack - The National [keywords]
 - 11-28 05:13: high / bearish (warning not confirmed by price): Keyword 'plunges': World Liberty Financial token WLFI plunges as ether sale deepens crypto governance crisis - Traders Union [keywords]
 - 11-27 20:54: low / neutral: No risk keywords in recent headlines [keywords]
 - 11-27 13:52: high / bearish (started a news block): Keyword 'hack': Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack - Bitcoin Magazine [keywords]
 - 11-27 04:00: high / bearish (warning not confirmed by price): Keyword 'crash': Bitcoin's crash fears fade ahead of $7.5 billion options expiry, but December tells a different story - CryptoSlate [keywords]
-- 11-26 19:30: high / bearish (warning not confirmed by price): Keyword 'hacking': Palo Alto Networks CEO warns Anthropic’s Mythos makes hacking easier - Crypto Briefing [keywords]
