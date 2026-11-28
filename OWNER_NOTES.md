@@ -51,6 +51,11 @@ anything that can be looked up (results, code, state) belongs elsewhere.
   roughly -17.5% worst drawdown instead of -24%, and fees 1.3% instead of 3.6% a year, for about
   5 points a year less return on average.
 
+- 2026-11-28 (weekly cycle): audit only, no candidates tested. Both tracks still flat at $5,000;
+  BTC about $59,900, below its 50/100/200-day averages ($74k/$77k/$72k). The intraday 30-day
+  paper run ends 2026-12-15; the 2026-12-19 cycle should score it against the README's pass
+  criteria and report to the owner.
+
 ## How the weekly cycle runs
 
 - It runs inside the owner's original conversation (session "Daily 1% gain trading agent plan"),
