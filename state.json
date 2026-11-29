@@ -9,17 +9,17 @@
  "high_water": 0.0,
  "pending": null,
  "marks": {
-  "BTC-USD": 59317.05,
-  "ETH-USD": 1645.85
+  "BTC-USD": 59402.84,
+  "ETH-USD": 1648.52
  },
- "day": "2026-11-28",
+ "day": "2026-11-29",
  "day_start_equity": 5000.0,
  "day_halt": "",
  "trades_today": 0,
  "week": "2026-W48",
  "week_start_equity": 5000.0,
  "shutdown": "",
- "last_ts": "2026-11-28T23:30:00Z",
+ "last_ts": "2026-11-29T06:45:00Z",
  "trades": [],
  "days": [
   {
@@ -120,6 +120,14 @@
   },
   {
    "day": "2026-11-27",
+   "start": 5000.0,
+   "end": 5000.0,
+   "pnl_pct": 0.0,
+   "halt": "",
+   "trades": 0
+  },
+  {
+   "day": "2026-11-28",
    "start": 5000.0,
    "end": 5000.0,
    "pnl_pct": 0.0,

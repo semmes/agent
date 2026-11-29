@@ -1145,9 +1145,38 @@
    "headlines": 61,
    "ts": 1795910299,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'crash': Micha\u00ebl van de Poppe Says Bitcoin's Crash Was a \u2018Once-A-Year\u2019 Buying Opportunity, Predicts $72K Rally Before 'Boring' December - Yahoo Finance",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.19,
+      "range_vs_typical": 0.4,
+      "worst_1h_pct": -0.32,
+      "hours_checked": 7.25
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.11,
+      "range_vs_typical": 0.3,
+      "worst_1h_pct": -0.41,
+      "hours_checked": 7.25
+     }
+    }
+   },
+   "headlines": 60,
+   "ts": 1795936193,
+   "action": null
   }
  ],
  "finished": false,
- "updated": 1795910299,
+ "updated": 1795936193,
  "news_block_until": 1795827156
 }
