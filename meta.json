@@ -1174,9 +1174,38 @@
    "headlines": 60,
    "ts": 1795936193,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'crash': Trump Family\u2019s Crypto Token Suffers Brutal Overnight Crash - The Daily Beast",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 0.05,
+      "range_vs_typical": 0.5,
+      "worst_1h_pct": -1.24,
+      "hours_checked": 9.25
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 0.02,
+      "range_vs_typical": 0.6,
+      "worst_1h_pct": -1.53,
+      "hours_checked": 9.25
+     }
+    }
+   },
+   "headlines": 65,
+   "ts": 1795969721,
+   "action": "started"
   }
  ],
  "finished": false,
- "updated": 1795936193,
- "news_block_until": 1795827156
+ "updated": 1795969721,
+ "news_block_until": 1795991321
 }
