@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2026-11-29 17:51 EST. Simulated money only.
+Updated 2026-11-29 23:08 EST. Simulated money only.
 
 **Status:** Flat, waiting for a setup.
 
@@ -29,8 +29,8 @@ Updated 2026-11-29 17:51 EST. Simulated money only.
 
 ## Latest news checks
 
+- 11-29 23:08: low / neutral: No risk keywords in recent headlines [keywords]
 - 11-29 17:51: low / neutral: No risk keywords in recent headlines [keywords]
 - 11-29 11:28: high / bearish (started a news block): Keyword 'crash': Trump Family’s Crypto Token Suffers Brutal Overnight Crash - The Daily Beast [keywords]
 - 11-29 02:09: high / bearish (warning not confirmed by price): Keyword 'crash': Michaël van de Poppe Says Bitcoin's Crash Was a ‘Once-A-Year’ Buying Opportunity, Predicts $72K Rally Before 'Boring' December - Yahoo Finance [keywords]
 - 11-28 18:58: high / bearish (warning not confirmed by price): Keyword 'plunges': Trump-backed crypto token plunges by more than 50 percent overnight - The Washington Post [keywords]
-- 11-28 13:25: high / bearish (warning not confirmed by price): Keyword 'hack': Binance founder suggests security complacency before $6.3bn hack - The National [keywords]
