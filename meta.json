@@ -1261,9 +1261,38 @@
    "headlines": 64,
    "ts": 1796011694,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'hacking': Hacking group WhiteArmor demands $15 million in Bitcoin from Foxconn - Crypto Briefing",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.34,
+      "range_vs_typical": 1.8,
+      "worst_1h_pct": -1.14,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.33,
+      "range_vs_typical": 1.7,
+      "worst_1h_pct": -1.66,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 73,
+   "ts": 1796054676,
+   "action": "started"
   }
  ],
  "finished": false,
- "updated": 1796011694,
- "news_block_until": 1795991321
+ "updated": 1796054676,
+ "news_block_until": 1796076276
 }
