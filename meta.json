@@ -1290,9 +1290,38 @@
    "headlines": 73,
    "ts": 1796054676,
    "action": "started"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'hacks': Crypto Hacks: 64 Attacks, $268.8M Lost in November - shattered.io",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.45,
+      "range_vs_typical": 1.0,
+      "worst_1h_pct": -1.1,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.49,
+      "range_vs_typical": 1.1,
+      "worst_1h_pct": -0.98,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 65,
+   "ts": 1796107546,
+   "action": null
   }
  ],
  "finished": false,
- "updated": 1796054676,
+ "updated": 1796107546,
  "news_block_until": 1796076276
 }
