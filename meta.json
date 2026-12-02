@@ -1319,9 +1319,38 @@
    "headlines": 65,
    "ts": 1796107546,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'hack': $6.3bn Binance hack rings alarm bells for African crypto users - African Business",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 0.36,
+      "range_vs_typical": 1.5,
+      "worst_1h_pct": -1.07,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 0.43,
+      "range_vs_typical": 1.4,
+      "worst_1h_pct": -1.6,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 65,
+   "ts": 1796185124,
+   "action": "started"
   }
  ],
  "finished": false,
- "updated": 1796107546,
- "news_block_until": 1796076276
+ "updated": 1796185124,
+ "news_block_until": 1796206724
 }

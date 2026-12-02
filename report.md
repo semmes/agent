@@ -1,8 +1,8 @@
 # Paper trading report
 
-Updated 2026-12-01 01:45 EST. Simulated money only.
+Updated 2026-12-01 23:18 EST. Simulated money only.
 
-**Status:** Flat, waiting for a setup.
+**Status:** Flat, waiting for a setup. New entries blocked by news until 12-02 05:18 EST.
 
 - **Equity:** $5,000.00 (+0.00% since start, today +0.00%)
 - **Completed days:** 16: 0 up, 0 down, 16 flat; hit +target on 0, hit loss cap on 0; worst day +0.00%
@@ -31,8 +31,8 @@ Updated 2026-12-01 01:45 EST. Simulated money only.
 
 ## Latest news checks
 
+- 12-01 23:18: high / bearish (started a news block): Keyword 'hack': $6.3bn Binance hack rings alarm bells for African crypto users - African Business [keywords]
 - 12-01 01:45: high / bearish (warning not confirmed by price): Keyword 'hacks': Crypto Hacks: 64 Attacks, $268.8M Lost in November - shattered.io [keywords]
 - 11-30 11:04: high / bearish (started a news block): Keyword 'hacking': Hacking group WhiteArmor demands $15 million in Bitcoin from Foxconn - Crypto Briefing [keywords]
 - 11-29 23:08: low / neutral: No risk keywords in recent headlines [keywords]
 - 11-29 17:51: low / neutral: No risk keywords in recent headlines [keywords]
-- 11-29 11:28: high / bearish (started a news block): Keyword 'crash': Trump Family’s Crypto Token Suffers Brutal Overnight Crash - The Daily Beast [keywords]
