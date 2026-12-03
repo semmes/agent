@@ -1348,9 +1348,38 @@
    "headlines": 65,
    "ts": 1796185124,
    "action": "started"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'hack': Binance hack recovery \u2014 North Korean Crypto Heist Recovers $28M - The Korea Daily",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 0.11,
+      "range_vs_typical": 0.5,
+      "worst_1h_pct": -0.83,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 0.22,
+      "range_vs_typical": 0.6,
+      "worst_1h_pct": -1.05,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 64,
+   "ts": 1796271228,
+   "action": null
   }
  ],
  "finished": false,
- "updated": 1796185124,
+ "updated": 1796271228,
  "news_block_until": 1796206724
 }
