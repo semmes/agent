@@ -1435,9 +1435,38 @@
    "headlines": 75,
    "ts": 1796393081,
    "action": "started"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'crashes': Bitcoin crashes below $50K for first time in 34 months - Yahoo Finance",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 0.17,
+      "range_vs_typical": 2.8,
+      "worst_1h_pct": -3.53,
+      "hours_checked": 7.75
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -1.25,
+      "range_vs_typical": 2.9,
+      "worst_1h_pct": -2.63,
+      "hours_checked": 7.75
+     }
+    }
+   },
+   "headlines": 73,
+   "ts": 1796421473,
+   "action": "started"
   }
  ],
  "finished": false,
- "updated": 1796393081,
- "news_block_until": 1796414681
+ "updated": 1796421473,
+ "news_block_until": 1796443073
 }
