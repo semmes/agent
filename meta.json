@@ -1377,9 +1377,38 @@
    "headlines": 64,
    "ts": 1796271228,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'plunges': Asia stocks slide on OpenAI revenue concerns; KOSPI plunges 3.5% and Bitcoin hits two-year low - Seeking Alpha",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.82,
+      "range_vs_typical": 2.0,
+      "worst_1h_pct": -3.14,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.94,
+      "range_vs_typical": 1.3,
+      "worst_1h_pct": -1.97,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 64,
+   "ts": 1796362257,
+   "action": "started"
   }
  ],
  "finished": false,
- "updated": 1796271228,
- "news_block_until": 1796206724
+ "updated": 1796362257,
+ "news_block_until": 1796383857
 }
