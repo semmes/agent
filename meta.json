@@ -1522,9 +1522,38 @@
    "headlines": 63,
    "ts": 1796474036,
    "action": "started"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'hack': Bitcoin\u2019s False Satoshi Movement Scare Unravels as Arkham Debunks Hack Claims - Bitcoin News",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 0.69,
+      "range_vs_typical": 1.6,
+      "worst_1h_pct": -4.93,
+      "hours_checked": 8.25
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 0.81,
+      "range_vs_typical": 1.5,
+      "worst_1h_pct": -7.04,
+      "hours_checked": 8.25
+     }
+    }
+   },
+   "headlines": 62,
+   "ts": 1796503895,
+   "action": "started"
   }
  ],
  "finished": false,
- "updated": 1796474036,
- "news_block_until": 1796495636
+ "updated": 1796503895,
+ "news_block_until": 1796525495
 }
