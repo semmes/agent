@@ -1493,9 +1493,38 @@
    "headlines": 68,
    "ts": 1796441660,
    "action": "extended"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'plunges': Gold & Silver Rally, Bitcoin Plunges: Buffett's Silver Bet - SD Bullion",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -4.24,
+      "range_vs_typical": 5.6,
+      "worst_1h_pct": -4.24,
+      "hours_checked": 9.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -5.13,
+      "range_vs_typical": 5.9,
+      "worst_1h_pct": -5.13,
+      "hours_checked": 9.0
+     }
+    }
+   },
+   "headlines": 63,
+   "ts": 1796474036,
+   "action": "started"
   }
  ],
  "finished": false,
- "updated": 1796441660,
- "news_block_until": 1796463260
+ "updated": 1796474036,
+ "news_block_until": 1796495636
 }
