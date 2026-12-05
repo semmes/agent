@@ -56,6 +56,9 @@ anything that can be looked up (results, code, state) belongs elsewhere.
   paper run ends 2026-12-15; the 2026-12-19 cycle should score it against the README's pass
   criteria and report to the owner.
 
+- 2026-12-05 (weekly cycle): audit only. BTC about $42,000 (down about 35% since the paper
+  start on 2026-11-15); both tracks still flat at $5,000, so the trend rules avoided the whole fall.
+
 ## How the weekly cycle runs
 
 - It runs inside the owner's original conversation (session "Daily 1% gain trading agent plan"),
