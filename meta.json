@@ -1464,9 +1464,38 @@
    "headlines": 73,
    "ts": 1796421473,
    "action": "started"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'crashing': Why Is Bitcoin Price Crashing So Much Today? - CryptoRank",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 0.59,
+      "range_vs_typical": 3.3,
+      "worst_1h_pct": -9.26,
+      "hours_checked": 5.75
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.21,
+      "range_vs_typical": 2.5,
+      "worst_1h_pct": -8.34,
+      "hours_checked": 5.75
+     }
+    }
+   },
+   "headlines": 68,
+   "ts": 1796441660,
+   "action": "extended"
   }
  ],
  "finished": false,
- "updated": 1796421473,
- "news_block_until": 1796443073
+ "updated": 1796441660,
+ "news_block_until": 1796463260
 }
