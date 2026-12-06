@@ -1609,9 +1609,38 @@
    "headlines": 62,
    "ts": 1796554138,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'crash': Bitcoin Fear Sinks Below FTX Crash Levels: Is the Bottom In? - Yahoo Finance",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.84,
+      "range_vs_typical": 1.1,
+      "worst_1h_pct": -2.66,
+      "hours_checked": 8.25
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 0.24,
+      "range_vs_typical": 0.7,
+      "worst_1h_pct": -2.44,
+      "hours_checked": 8.25
+     }
+    }
+   },
+   "headlines": 64,
+   "ts": 1796584401,
+   "action": "started"
   }
  ],
  "finished": false,
- "updated": 1796554138,
- "news_block_until": 1796544971
+ "updated": 1796584401,
+ "news_block_until": 1796606001
 }
