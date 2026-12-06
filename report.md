@@ -1,8 +1,8 @@
 # Paper trading report
 
-Updated 2026-12-05 15:51 EST. Simulated money only.
+Updated 2026-12-05 21:16 EST. Simulated money only.
 
-**Status:** Flat, waiting for a setup. New entries blocked by news until 12-05 21:51 EST.
+**Status:** Flat, waiting for a setup. New entries blocked by news until 12-06 03:16 EST.
 
 - **Equity:** $5,000.00 (+0.00% since start, today +0.00%)
 - **Completed days:** 20: 0 up, 0 down, 20 flat; hit +target on 0, hit loss cap on 0; worst day +0.00%
@@ -35,8 +35,8 @@ Updated 2026-12-05 15:51 EST. Simulated money only.
 
 ## Latest news checks
 
+- 12-05 21:16: high / bearish (extended a news block): Keyword 'plunges': Bitcoin plunges 66% from record high as quantum computing fears shake crypto market - Ynetnews [keywords]
 - 12-05 15:51: high / bearish (started a news block): Keyword 'hack': Bitcoin’s False Satoshi Movement Scare Unravels as Arkham Debunks Hack Claims - Bitcoin News [keywords]
 - 12-05 07:33: high / bearish (started a news block): Keyword 'plunges': Gold & Silver Rally, Bitcoin Plunges: Buffett's Silver Bet - SD Bullion [keywords]
 - 12-04 22:34: high / bearish (extended a news block): Keyword 'crashing': Why Is Bitcoin Price Crashing So Much Today? - CryptoRank [keywords]
 - 12-04 16:57: high / bearish (started a news block): Keyword 'crashes': Bitcoin crashes below $50K for first time in 34 months - Yahoo Finance [keywords]
-- 12-04 09:04: high / bearish (started a news block): Keyword 'crashing': Top Six Reasons Why Bitcoin Price Is Crashing Towards $50K Today - Cryptonews.net [keywords]
