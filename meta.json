@@ -1667,9 +1667,38 @@
    "headlines": 64,
    "ts": 1796606910,
    "action": "started"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'plunges': Bitcoin Plunges to $41,000 on AI-Discovered Encryption Flaw, a 3-Year Low - BigGo Finance",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -1.4,
+      "range_vs_typical": 1.2,
+      "worst_1h_pct": -1.4,
+      "hours_checked": 9.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.83,
+      "range_vs_typical": 1.1,
+      "worst_1h_pct": -0.83,
+      "hours_checked": 9.0
+     }
+    }
+   },
+   "headlines": 70,
+   "ts": 1796639348,
+   "action": null
   }
  ],
  "finished": false,
- "updated": 1796606910,
+ "updated": 1796639348,
  "news_block_until": 1796628510
 }
