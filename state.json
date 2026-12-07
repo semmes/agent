@@ -9,8 +9,8 @@
  "high_water": 0.0,
  "pending": null,
  "marks": {
-  "BTC-USD": 47951.48,
-  "ETH-USD": 1497.79
+  "BTC-USD": 47631.57,
+  "ETH-USD": 1450.81
  },
  "day": "2026-12-07",
  "day_start_equity": 5000.0,
@@ -19,7 +19,7 @@
  "week": "2026-W50",
  "week_start_equity": 5000.0,
  "shutdown": "",
- "last_ts": "2026-12-07T10:00:00Z",
+ "last_ts": "2026-12-07T23:30:00Z",
  "trades": [],
  "days": [
   {

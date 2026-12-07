@@ -1,8 +1,8 @@
 # Paper trading report
 
-Updated 2026-12-07 05:29 EST. Simulated money only.
+Updated 2026-12-07 18:59 EST. Simulated money only.
 
-**Status:** Flat, waiting for a setup.
+**Status:** Flat, waiting for a setup. New entries blocked by news until 12-08 00:59 EST.
 
 - **Equity:** $5,000.00 (+0.00% since start, today +0.00%)
 - **Completed days:** 22: 0 up, 0 down, 22 flat; hit +target on 0, hit loss cap on 0; worst day +0.00%
@@ -37,8 +37,8 @@ Updated 2026-12-07 05:29 EST. Simulated money only.
 
 ## Latest news checks
 
+- 12-07 18:59: high / bearish (started a news block): Keyword 'crash': PEPE Coin Price Jumps 15% as Meme Token Defies Crypto Market Crash: Can the Rally Last? - Cryptonews.net [keywords]
 - 12-07 05:29: high / bearish (warning not confirmed by price): Keyword 'plunges': Bitcoin Plunges to $41,000 on AI-Discovered Encryption Flaw, a 3-Year Low - BigGo Finance [keywords]
 - 12-06 20:28: high / bearish (started a news block): Keyword 'crash': Bitcoin rises to $46.5k after encryption fears spark crypto crash - Investing.com [keywords]
 - 12-06 14:13: high / bearish (started a news block): Keyword 'crash': Bitcoin Fear Sinks Below FTX Crash Levels: Is the Bottom In? - Yahoo Finance [keywords]
 - 12-06 05:48: high / bearish (warning not confirmed by price): Keyword 'plunges': Cryptocalypse — Bitcoin Plunges as AI Spurs Urgent PQC Shift - The Korea Daily [keywords]
-- 12-05 21:16: high / bearish (extended a news block): Keyword 'plunges': Bitcoin plunges 66% from record high as quantum computing fears shake crypto market - Ynetnews [keywords]
