@@ -1638,9 +1638,38 @@
    "headlines": 64,
    "ts": 1796584401,
    "action": "started"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'crash': Bitcoin rises to $46.5k after encryption fears spark crypto crash - Investing.com",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.94,
+      "range_vs_typical": 1.3,
+      "worst_1h_pct": -1.56,
+      "hours_checked": 6.25
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.44,
+      "range_vs_typical": 1.3,
+      "worst_1h_pct": -1.01,
+      "hours_checked": 6.25
+     }
+    }
+   },
+   "headlines": 64,
+   "ts": 1796606910,
+   "action": "started"
   }
  ],
  "finished": false,
- "updated": 1796584401,
- "news_block_until": 1796606001
+ "updated": 1796606910,
+ "news_block_until": 1796628510
 }
