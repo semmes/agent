@@ -1725,9 +1725,38 @@
    "headlines": 70,
    "ts": 1796687994,
    "action": "started"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'bankrupt': 'At $50,000, Miners Would Go Bankrupt and Be Forced to Sell Their BTC Reserves,' Michael Burry Warned in February. Bitcoin Is Now Below That Price. Here's What the Fall Has Cost a 62-Year-Old With $80,000 in a Bitcoin ETF - 24/7 Wall St.",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -1.0,
+      "range_vs_typical": 0.8,
+      "worst_1h_pct": -1.86,
+      "hours_checked": 11.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.76,
+      "range_vs_typical": 0.7,
+      "worst_1h_pct": -1.52,
+      "hours_checked": 11.0
+     }
+    }
+   },
+   "headlines": 71,
+   "ts": 1796726953,
+   "action": "started"
   }
  ],
  "finished": false,
- "updated": 1796687994,
- "news_block_until": 1796709594
+ "updated": 1796726953,
+ "news_block_until": 1796748553
 }

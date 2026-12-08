@@ -1,8 +1,8 @@
 # Trend track (paper)
 
-As of the 2026-12-06 daily close. Simulated money only.
+As of the 2026-12-07 daily close. Simulated money only.
 
-- **Equity:** $5,000.00 (+0.00% since start; the 20%/yr pace would be +1.16%)
+- **Equity:** $5,000.00 (+0.00% since start; the 20%/yr pace would be +1.21%)
 - **This month:** +0.00% (pace needs about 1.53% a month)
 - **Position:** 0% in BTC-USD
 - **Drawdown from peak:** 0.00% (breaker at -15%)
