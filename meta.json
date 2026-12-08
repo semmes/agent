@@ -1754,9 +1754,38 @@
    "headlines": 71,
    "ts": 1796726953,
    "action": "started"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'crash': Has Bitcoin Ever Lost Money 3 Years After a 65% Crash? - 24/7 Wall St.",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.13,
+      "range_vs_typical": 0.4,
+      "worst_1h_pct": -2.0,
+      "hours_checked": 11.5
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.0,
+      "range_vs_typical": 0.3,
+      "worst_1h_pct": -2.13,
+      "hours_checked": 11.5
+     }
+    }
+   },
+   "headlines": 67,
+   "ts": 1796768361,
+   "action": "started"
   }
  ],
  "finished": false,
- "updated": 1796726953,
- "news_block_until": 1796748553
+ "updated": 1796768361,
+ "news_block_until": 1796789961
 }
