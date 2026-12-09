@@ -1812,9 +1812,38 @@
    "headlines": 70,
    "ts": 1796799872,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'crashed': Bitcoin\u2019s price crashed on AI hacking fears. Are these fears overblown? - Blockspace Media",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.06,
+      "range_vs_typical": 1.1,
+      "worst_1h_pct": -2.47,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.21,
+      "range_vs_typical": 1.3,
+      "worst_1h_pct": -2.38,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 78,
+   "ts": 1796854833,
+   "action": "started"
   }
  ],
  "finished": false,
- "updated": 1796799872,
- "news_block_until": 1796789961
+ "updated": 1796854833,
+ "news_block_until": 1796876433
 }
