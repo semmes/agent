@@ -1870,9 +1870,38 @@
    "headlines": 68,
    "ts": 1796899534,
    "action": "started"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'crash': Bitcoin Long Liquidations Near $10 Billion as Crypto Market Crash Deepens - Cryptonews.net",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 1.07,
+      "range_vs_typical": 0.9,
+      "worst_1h_pct": -1.16,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 1.04,
+      "range_vs_typical": 0.9,
+      "worst_1h_pct": -0.75,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 66,
+   "ts": 1796962797,
+   "action": null
   }
  ],
  "finished": false,
- "updated": 1796899534,
+ "updated": 1796962797,
  "news_block_until": 1796921134
 }
