@@ -1899,9 +1899,38 @@
    "headlines": 66,
    "ts": 1796962797,
    "action": null
+  },
+  {
+   "risk": "low",
+   "direction": "neutral",
+   "reason": "No risk keywords in recent headlines",
+   "warning": false,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 0.5,
+      "range_vs_typical": 0.7,
+      "worst_1h_pct": -1.87,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 0.46,
+      "range_vs_typical": 0.7,
+      "worst_1h_pct": -2.04,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 68,
+   "ts": 1797024023,
+   "action": null
   }
  ],
  "finished": false,
- "updated": 1796962797,
+ "updated": 1797024023,
  "news_block_until": 1796921134
 }
