@@ -59,6 +59,8 @@ anything that can be looked up (results, code, state) belongs elsewhere.
 - 2026-12-05 (weekly cycle): audit only. BTC about $42,000 (down about 35% since the paper
   start on 2026-11-15); both tracks still flat at $5,000, so the trend rules avoided the whole fall.
 
+- 2026-12-12 (weekly cycle): audit only. BTC about $47,000; both tracks still flat at $5,000.
+
 ## How the weekly cycle runs
 
 - It runs inside the owner's original conversation (session "Daily 1% gain trading agent plan"),
