@@ -1928,9 +1928,38 @@
    "headlines": 68,
    "ts": 1797024023,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'crash': Retail Is Buying the Bitcoin Crash, but the FTX Bottom Saw Three Times the Rush - CryptoPotato",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 0.26,
+      "range_vs_typical": 0.3,
+      "worst_1h_pct": -0.42,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 0.17,
+      "range_vs_typical": 0.3,
+      "worst_1h_pct": -0.29,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 62,
+   "ts": 1797074887,
+   "action": null
   }
  ],
  "finished": false,
- "updated": 1797024023,
+ "updated": 1797074887,
  "news_block_until": 1796921134
 }
