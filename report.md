@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2026-12-12 06:28 EST. Simulated money only.
+Updated 2026-12-12 22:14 EST. Simulated money only.
 
 **Status:** Flat, waiting for a setup.
 
@@ -42,8 +42,8 @@ Updated 2026-12-12 06:28 EST. Simulated money only.
 
 ## Latest news checks
 
+- 12-12 22:14: high / bearish (warning not confirmed by price): Keyword 'suspends trading': Australian Crypto Platform Bamboo Suspends Trading and Withdrawals, Putting $18.5 Million in Customer Assets at Risk - TradingView [keywords]
 - 12-12 06:28: high / bearish (warning not confirmed by price): Keyword 'crash': Retail Is Buying the Bitcoin Crash, but the FTX Bottom Saw Three Times the Rush - CryptoPotato [keywords]
 - 12-11 16:20: low / neutral: No risk keywords in recent headlines [keywords]
 - 12-10 23:19: high / bearish (warning not confirmed by price): Keyword 'crash': Bitcoin Long Liquidations Near $10 Billion as Crypto Market Crash Deepens - Cryptonews.net [keywords]
 - 12-10 05:45: high / bearish (started a news block): Keyword 'crash': Bitcoin resurrects at $51,000: The Winklevoss brothers defy the crash prophets - Cointribune [keywords]
-- 12-09 17:20: high / bearish (started a news block): Keyword 'crashed': Bitcoin’s price crashed on AI hacking fears. Are these fears overblown? - Blockspace Media [keywords]

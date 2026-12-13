@@ -1957,9 +1957,38 @@
    "headlines": 62,
    "ts": 1797074887,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'suspends trading': Australian Crypto Platform Bamboo Suspends Trading and Withdrawals, Putting $18.5 Million in Customer Assets at Risk - TradingView",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 0.13,
+      "range_vs_typical": 0.3,
+      "worst_1h_pct": -1.21,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 0.25,
+      "range_vs_typical": 0.4,
+      "worst_1h_pct": -0.94,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 60,
+   "ts": 1797131699,
+   "action": null
   }
  ],
  "finished": false,
- "updated": 1797074887,
+ "updated": 1797131699,
  "news_block_until": 1796921134
 }
