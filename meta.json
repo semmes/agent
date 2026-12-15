@@ -2044,9 +2044,38 @@
    "headlines": 66,
    "ts": 1797236012,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'hacker': Binance Hacker Sold $38 Million in ETH, Lookonchain Says - The Defiant",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.41,
+      "range_vs_typical": 1.1,
+      "worst_1h_pct": -2.29,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 0.08,
+      "range_vs_typical": 1.1,
+      "worst_1h_pct": -3.44,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 63,
+   "ts": 1797312986,
+   "action": "started"
   }
  ],
  "finished": false,
- "updated": 1797236012,
- "news_block_until": 1796921134
+ "updated": 1797312986,
+ "news_block_until": 1797334586
 }
