@@ -1,8 +1,8 @@
 # Paper trading report
 
-Updated 2026-12-15 00:36 EST. Simulated money only.
+Updated 2026-12-15 20:31 EST. Simulated money only.
 
-**Status:** Flat, waiting for a setup. New entries blocked by news until 12-15 06:36 EST.
+**Status:** 30-day paper run complete.
 
 - **Equity:** $5,000.00 (+0.00% since start, today +0.00%)
 - **Completed days:** 30: 0 up, 0 down, 30 flat; hit +target on 0, hit loss cap on 0; worst day +0.00%
@@ -45,8 +45,8 @@ Updated 2026-12-15 00:36 EST. Simulated money only.
 
 ## Latest news checks
 
+- 12-15 20:31: high / bearish (started a news block): Keyword 'crash': Peter Schiff's Bitcoin Price Prediction Points to a Crash Below $30,000 - Coinpaper [keywords]
 - 12-15 00:36: high / bearish (started a news block): Keyword 'hacker': Binance Hacker Sold $38 Million in ETH, Lookonchain Says - The Defiant [keywords]
 - 12-14 03:13: high / bearish (warning not confirmed by price): Keyword 'crash': Bitcoin’s forced selling is over, says analyst who called the crash from $126,000 [keywords]
 - 12-13 13:21: low / neutral: No risk keywords in recent headlines [keywords]
 - 12-12 22:14: high / bearish (warning not confirmed by price): Keyword 'suspends trading': Australian Crypto Platform Bamboo Suspends Trading and Withdrawals, Putting $18.5 Million in Customer Assets at Risk - TradingView [keywords]
-- 12-12 06:28: high / bearish (warning not confirmed by price): Keyword 'crash': Retail Is Buying the Bitcoin Crash, but the FTX Bottom Saw Three Times the Rush - CryptoPotato [keywords]
