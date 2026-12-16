@@ -2102,9 +2102,38 @@
    "headlines": 66,
    "ts": 1797384707,
    "action": "started"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'crash': Cathie Wood Dumps $42M in Nvidia as She Buys the Crypto Crash - CCN.com",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 0.64,
+      "range_vs_typical": 1.4,
+      "worst_1h_pct": -1.75,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.08,
+      "range_vs_typical": 1.4,
+      "worst_1h_pct": -1.82,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 68,
+   "ts": 1797425503,
+   "action": "started"
   }
  ],
  "finished": true,
- "updated": 1797384707,
- "news_block_until": 1797406307
+ "updated": 1797425503,
+ "news_block_until": 1797447103
 }
