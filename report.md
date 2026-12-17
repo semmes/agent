@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2026-12-16 21:16 EST. Simulated money only.
+Updated 2026-12-17 03:48 EST. Simulated money only.
 
 **Status:** 30-day paper run complete.
 
@@ -45,8 +45,8 @@ Updated 2026-12-16 21:16 EST. Simulated money only.
 
 ## Latest news checks
 
+- 12-17 03:48: high / bearish (warning not confirmed by price): Keyword 'hacked': Hacked off: 2026 a year in crypto crime like none before it - CoinGeek [keywords]
 - 12-16 21:16: high / bearish (started a news block): Keyword 'plunges': Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry [keywords]
 - 12-16 16:39: low / neutral: No risk keywords in recent headlines [keywords]
 - 12-16 07:51: high / bearish (started a news block): Keyword 'crash': Cathie Wood Dumps $42M in Nvidia as She Buys the Crypto Crash - CCN.com [keywords]
 - 12-15 20:31: high / bearish (started a news block): Keyword 'crash': Peter Schiff's Bitcoin Price Prediction Points to a Crash Below $30,000 - Coinpaper [keywords]
-- 12-15 00:36: high / bearish (started a news block): Keyword 'hacker': Binance Hacker Sold $38 Million in ETH, Lookonchain Says - The Defiant [keywords]
