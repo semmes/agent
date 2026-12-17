@@ -2276,9 +2276,38 @@
    "headlines": 70,
    "ts": 1797539425,
    "action": "started"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'hackers': North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -2.11,
+      "range_vs_typical": 3.4,
+      "worst_1h_pct": -2.11,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -2.66,
+      "range_vs_typical": 4.0,
+      "worst_1h_pct": -2.66,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 70,
+   "ts": 1797551439,
+   "action": "extended"
   }
  ],
  "finished": true,
- "updated": 1797539425,
- "news_block_until": 1797561025
+ "updated": 1797551439,
+ "news_block_until": 1797573039
 }
