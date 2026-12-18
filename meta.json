@@ -2363,9 +2363,38 @@
    "headlines": 66,
    "ts": 1797592387,
    "action": "started"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'hackers': FBI Warns of Fake Crypto Company Used by North Korean Hackers to Steal Funds - Bitcoin News",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 1.84,
+      "range_vs_typical": 2.5,
+      "worst_1h_pct": -1.23,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 2.13,
+      "range_vs_typical": 3.0,
+      "worst_1h_pct": -0.78,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 66,
+   "ts": 1797612855,
+   "action": null
   }
  ],
  "finished": true,
- "updated": 1797592387,
+ "updated": 1797612855,
  "news_block_until": 1797613987
 }
