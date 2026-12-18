@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2026-12-18 00:05 EST. Simulated money only.
+Updated 2026-12-18 06:13 EST. Simulated money only.
 
 **Status:** 30-day paper run complete.
 
@@ -45,8 +45,8 @@ Updated 2026-12-18 00:05 EST. Simulated money only.
 
 ## Latest news checks
 
+- 12-18 06:13: high / bearish (started a news block): Keyword 'hackers': State-sponsored North Korean hackers stole 83% of all crypto taken in 2026, or $7.4 billion — a single heist alone accounted for $6.36 billion - Tom's Hardware [keywords]
 - 12-18 00:05: high / bearish (extended a news block): Keyword 'plunge': Bitcoin Plunge Leaves Investors in Trump Family Firms With 3.9 Trillion Won in Losses - 매일경제 [keywords]
 - 12-17 18:50: high / bearish (extended a news block): Keyword 'hackers': North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express [keywords]
 - 12-17 15:30: high / bearish (started a news block): Keyword 'hack': Mercado Bitcoin reopens crypto withdrawals 45 days after November hack - TradingView [keywords]
 - 12-17 10:45: low / neutral: No risk keywords in recent headlines [keywords]
-- 12-17 03:48: high / bearish (warning not confirmed by price): Keyword 'hacked': Hacked off: 2026 a year in crypto crime like none before it - CoinGeek [keywords]
