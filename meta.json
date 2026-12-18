@@ -2305,9 +2305,38 @@
    "headlines": 70,
    "ts": 1797551439,
    "action": "extended"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'plunge': Bitcoin Plunge Leaves Investors in Trump Family Firms With 3.9 Trillion Won in Losses - \ub9e4\uc77c\uacbd\uc81c",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.21,
+      "range_vs_typical": 0.9,
+      "worst_1h_pct": -2.14,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.08,
+      "range_vs_typical": 0.7,
+      "worst_1h_pct": -2.66,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 63,
+   "ts": 1797570325,
+   "action": "extended"
   }
  ],
  "finished": true,
- "updated": 1797551439,
- "news_block_until": 1797573039
+ "updated": 1797570325,
+ "news_block_until": 1797591925
 }
