@@ -2537,9 +2537,38 @@
    "headlines": 61,
    "ts": 1797711128,
    "action": "started"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'crashes': How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes? - 24/7 Wall St.",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 0.1,
+      "range_vs_typical": 0.4,
+      "worst_1h_pct": -0.99,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 0.34,
+      "range_vs_typical": 0.6,
+      "worst_1h_pct": -1.54,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 60,
+   "ts": 1797722845,
+   "action": "extended"
   }
  ],
  "finished": true,
- "updated": 1797711128,
- "news_block_until": 1797732728
+ "updated": 1797722845,
+ "news_block_until": 1797744445
 }
