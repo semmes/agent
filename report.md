@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2026-12-19 06:53 EST. Simulated money only.
+Updated 2026-12-19 15:12 EST. Simulated money only.
 
 **Status:** 30-day paper run complete.
 
@@ -45,8 +45,8 @@ Updated 2026-12-19 06:53 EST. Simulated money only.
 
 ## Latest news checks
 
+- 12-19 15:12: high / bearish (started a news block): Keyword 'crash': McGlone Doubles Down on $10K Bitcoin Crash Call for 2027 - Bitcoin News [keywords]
 - 12-19 06:53: low / neutral: No risk keywords in recent headlines [keywords]
 - 12-19 00:40: low / neutral: No risk keywords in recent headlines [keywords]
 - 12-18 19:23: high / bearish (warning not confirmed by price): Keyword 'bankruptcy': Brazil Crypto Bill Shielding Coins From Exchange Bankruptcy Clears Senate - Cryptonews.net [keywords]
 - 12-18 16:04: high / bearish (warning not confirmed by price): Keyword 'hacks': Crypto firms take nearly five hours to disclose major hacks in a record $9.6 billion year for theft - Cryptonews.net [keywords]
-- 12-18 11:54: high / bearish (warning not confirmed by price): Keyword 'hackers': FBI Warns of Fake Crypto Company Used by North Korean Hackers to Steal Funds - Bitcoin News [keywords]
