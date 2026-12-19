@@ -61,6 +61,13 @@ anything that can be looked up (results, code, state) belongs elsewhere.
 
 - 2026-12-12 (weekly cycle): audit only. BTC about $47,000; both tracks still flat at $5,000.
 
+- 2026-12-19 (weekly cycle): the intraday 30-day paper run ended 2026-12-15 with 0 trades and
+  $5,000.00, failing the "ending balance above $5,000" and "at least 5 trades" criteria. It
+  preserved capital while BTC fell 30%, but it tested nothing about the rules. Owner asked to
+  decide: retire the intraday track (recommended, as the backtest already showed it cannot beat
+  fees), run another 30 days unchanged, or redesign and retest. The trend track continues; it
+  has also made no trades yet (BTC below all three averages since the start).
+
 ## How the weekly cycle runs
 
 - It runs inside the owner's original conversation (session "Daily 1% gain trading agent plan"),
