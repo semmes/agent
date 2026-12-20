@@ -2595,9 +2595,38 @@
    "headlines": 60,
    "ts": 1797733122,
    "action": "extended"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'crash': XRP surges in value as cryptocurrency market recovers after crash - The Sun",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 0.32,
+      "range_vs_typical": 0.6,
+      "worst_1h_pct": -0.98,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 0.41,
+      "range_vs_typical": 0.7,
+      "worst_1h_pct": -1.13,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 61,
+   "ts": 1797756140,
+   "action": null
   }
  ],
  "finished": true,
- "updated": 1797733122,
+ "updated": 1797756140,
  "news_block_until": 1797754722
 }
