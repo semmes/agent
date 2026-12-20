@@ -2682,9 +2682,38 @@
    "headlines": 62,
    "ts": 1797795202,
    "action": "extended"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'bankrupt': What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St.",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.45,
+      "range_vs_typical": 1.6,
+      "worst_1h_pct": -1.94,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.64,
+      "range_vs_typical": 1.8,
+      "worst_1h_pct": -2.55,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 61,
+   "ts": 1797806734,
+   "action": "extended"
   }
  ],
  "finished": true,
- "updated": 1797795202,
- "news_block_until": 1797816802
+ "updated": 1797806734,
+ "news_block_until": 1797828334
 }
