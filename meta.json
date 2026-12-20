@@ -2566,9 +2566,38 @@
    "headlines": 60,
    "ts": 1797722845,
    "action": "extended"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'plunge': Bitcoin and Gold Price Plunge Reignites Tether Reserve Debate: \"We Have Capacity to Raise Capital\" - BigGo Finance",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.5,
+      "range_vs_typical": 0.8,
+      "worst_1h_pct": -0.99,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.48,
+      "range_vs_typical": 1.0,
+      "worst_1h_pct": -1.54,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 60,
+   "ts": 1797733122,
+   "action": "extended"
   }
  ],
  "finished": true,
- "updated": 1797722845,
- "news_block_until": 1797744445
+ "updated": 1797733122,
+ "news_block_until": 1797754722
 }
