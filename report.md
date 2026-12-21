@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2026-12-21 03:45 EST. Simulated money only.
+Updated 2026-12-21 13:51 EST. Simulated money only.
 
 **Status:** 30-day paper run complete.
 
@@ -45,8 +45,8 @@ Updated 2026-12-21 03:45 EST. Simulated money only.
 
 ## Latest news checks
 
+- 12-21 13:51: high / bearish (started a news block): Keyword 'crashes': Bitcoin Is Down 60% From Its High. How Often Did BTC Recover After Similar Crashes? - 24/7 Wall St. [keywords]
 - 12-21 03:45: low / neutral: No risk keywords in recent headlines [keywords]
 - 12-20 20:58: high / bearish (extended a news block): Keyword 'hackers': Microsoft CEO warns AI risks tipping the scales in favor of hackers [keywords]
 - 12-20 17:45: high / bearish (extended a news block): Keyword 'bankrupt': What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St. [keywords]
 - 12-20 14:33: high / bearish (extended a news block): Keyword 'crash': Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun [keywords]
-- 12-20 10:12: high / bearish (started a news block): Keyword 'stolen': Galaxy’s Alex Thorn says 73% of Bitcoin stolen in Coldcard thefts remains untouched - Crypto Briefing [keywords]

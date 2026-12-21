@@ -2769,9 +2769,38 @@
    "headlines": 65,
    "ts": 1797842720,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'crashes': Bitcoin Is Down 60% From Its High. How Often Did BTC Recover After Similar Crashes? - 24/7 Wall St.",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.37,
+      "range_vs_typical": 0.7,
+      "worst_1h_pct": -1.48,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.13,
+      "range_vs_typical": 0.4,
+      "worst_1h_pct": -2.22,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 69,
+   "ts": 1797879105,
+   "action": "started"
   }
  ],
  "finished": true,
- "updated": 1797842720,
- "news_block_until": 1797839908
+ "updated": 1797879105,
+ "news_block_until": 1797900705
 }
