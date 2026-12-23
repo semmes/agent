@@ -2943,9 +2943,38 @@
    "headlines": 66,
    "ts": 1797990128,
    "action": "started"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'hacked': Dogecoin says hacked third-party bridge was not an official link to Ethereum - PrimeXBT",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.26,
+      "range_vs_typical": 0.6,
+      "worst_1h_pct": -1.49,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.39,
+      "range_vs_typical": 0.7,
+      "worst_1h_pct": -1.25,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 65,
+   "ts": 1798015273,
+   "action": "started"
   }
  ],
  "finished": true,
- "updated": 1797990128,
- "news_block_until": 1798011728
+ "updated": 1798015273,
+ "news_block_until": 1798036873
 }
