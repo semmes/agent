@@ -3001,9 +3001,38 @@
    "headlines": 68,
    "ts": 1798043381,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'crash': Bitcoin's December 2026 crash: liquidations by leverage for COINBASE:BTCUSD by SignalCheckerHQ - TradingView",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.47,
+      "range_vs_typical": 1.4,
+      "worst_1h_pct": -1.2,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.01,
+      "range_vs_typical": 1.1,
+      "worst_1h_pct": -1.2,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 65,
+   "ts": 1798061435,
+   "action": null
   }
  ],
  "finished": true,
- "updated": 1798043381,
+ "updated": 1798061435,
  "news_block_until": 1798036873
 }
