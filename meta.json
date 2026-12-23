@@ -2972,9 +2972,38 @@
    "headlines": 65,
    "ts": 1798015273,
    "action": "started"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'plunged': Bitcoin Has Plunged 47% in 2026. Here Are 3 Reasons It Can Rebound in 2027. - Yahoo Finance",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 0.51,
+      "range_vs_typical": 1.7,
+      "worst_1h_pct": -1.2,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 0.22,
+      "range_vs_typical": 1.5,
+      "worst_1h_pct": -1.2,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 68,
+   "ts": 1798043381,
+   "action": null
   }
  ],
  "finished": true,
- "updated": 1798015273,
+ "updated": 1798043381,
  "news_block_until": 1798036873
 }
