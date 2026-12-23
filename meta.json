@@ -2914,9 +2914,38 @@
    "headlines": 67,
    "ts": 1797974669,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'plunge': Bitcoin could see more pain even after a 65% plunge - The Economic Times",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.54,
+      "range_vs_typical": 1.1,
+      "worst_1h_pct": -1.49,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.65,
+      "range_vs_typical": 1.4,
+      "worst_1h_pct": -1.25,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 66,
+   "ts": 1797990128,
+   "action": "started"
   }
  ],
  "finished": true,
- "updated": 1797974669,
- "news_block_until": 1797976039
+ "updated": 1797990128,
+ "news_block_until": 1798011728
 }
