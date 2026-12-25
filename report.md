@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2026-12-25 03:54 EST. Simulated money only.
+Updated 2026-12-25 11:28 EST. Simulated money only.
 
 **Status:** 30-day paper run complete.
 
@@ -45,8 +45,8 @@ Updated 2026-12-25 03:54 EST. Simulated money only.
 
 ## Latest news checks
 
+- 12-25 11:28: high / bearish (started a news block): Keyword 'exploit': Coinbase Hit by Reported $80M Exploit Weeks Before Bitcoin Security Upgrade - Coinpaper [keywords]
 - 12-25 03:54: high / bearish (warning not confirmed by price): Keyword 'crashed': Bitcoin crashed, but these 3 crypto projects made billions - TheStreet [keywords]
 - 12-24 20:43: high / bearish (extended a news block): Keyword 'crash': Cryptocurrency crash latest – Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun [keywords]
 - 12-24 16:27: high / bearish (started a news block): Keyword 'hacked': The 24-Hour Clock: What to Do When Your Crypto Gets Hacked - Cryptonews.net [keywords]
 - 12-24 11:23: low / neutral: No risk keywords in recent headlines [keywords]
-- 12-24 03:42: high / bearish (warning not confirmed by price): Keyword 'hacked': The 24-Hour Clock: What to Do When Your Crypto Gets Hacked - Bitcoin News [keywords]
