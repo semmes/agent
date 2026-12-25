@@ -3146,9 +3146,38 @@
    "headlines": 63,
    "ts": 1798147655,
    "action": "started"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'crash': Cryptocurrency crash latest \u2013 Bitcoin and Ethereum plunge to one year low as new Clucoin currency surges - The Sun",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 0.23,
+      "range_vs_typical": 1.1,
+      "worst_1h_pct": -2.24,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 0.23,
+      "range_vs_typical": 0.9,
+      "worst_1h_pct": -2.16,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 60,
+   "ts": 1798162999,
+   "action": "extended"
   }
  ],
  "finished": true,
- "updated": 1798147655,
- "news_block_until": 1798169255
+ "updated": 1798162999,
+ "news_block_until": 1798184599
 }
