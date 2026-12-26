@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2026-12-26 14:39 EST. Simulated money only.
+Updated 2026-12-26 18:35 EST. Simulated money only.
 
 **Status:** 30-day paper run complete.
 
@@ -45,8 +45,8 @@ Updated 2026-12-26 14:39 EST. Simulated money only.
 
 ## Latest news checks
 
+- 12-26 18:35: high / bearish (warning not confirmed by price): Keyword 'hackers': Coinbase says hackers exploited bug to steal corporate cash - Reuters [keywords]
 - 12-26 14:39: high / bearish (warning not confirmed by price): Keyword 'hackers': North Korean hackers exploit AI in $400 million crypto theft - MedyaPress [keywords]
 - 12-26 10:13: high / bearish (warning not confirmed by price): Keyword 'hackers': North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - tovima.com [keywords]
 - 12-26 03:31: high / bearish (warning not confirmed by price): Keyword 'stolen': Coinbase confirms corporate cash stolen via bug - Cryptonews [keywords]
 - 12-25 20:40: high / bearish (extended a news block): Keyword 'exploit': Crypto Wallet Luminite Detects Exploit Affecting FSwap Bridge, Suspends Cross-Chain Swaps - WEEX [keywords]
-- 12-25 16:32: high / bearish (extended a news block): Keyword 'crashes': Is There a Risk of a New Bottom in Bitcoin? Glassnode Examines 7 Past Crashes! - Cryptonews.net [keywords]
