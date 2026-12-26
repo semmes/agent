@@ -3291,9 +3291,38 @@
    "headlines": 61,
    "ts": 1798249249,
    "action": "extended"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'stolen': Coinbase confirms corporate cash stolen via bug - Cryptonews",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 0.24,
+      "range_vs_typical": 0.9,
+      "worst_1h_pct": -1.21,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 0.45,
+      "range_vs_typical": 1.1,
+      "worst_1h_pct": -1.18,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 60,
+   "ts": 1798273863,
+   "action": null
   }
  ],
  "finished": true,
- "updated": 1798249249,
+ "updated": 1798273863,
  "news_block_until": 1798270849
 }
