@@ -3349,9 +3349,38 @@
    "headlines": 62,
    "ts": 1798297988,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'hackers': North Korean hackers exploit AI in $400 million crypto theft - MedyaPress",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.34,
+      "range_vs_typical": 1.0,
+      "worst_1h_pct": -0.62,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.3,
+      "range_vs_typical": 0.9,
+      "worst_1h_pct": -0.54,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 62,
+   "ts": 1798313980,
+   "action": null
   }
  ],
  "finished": true,
- "updated": 1798297988,
+ "updated": 1798313980,
  "news_block_until": 1798270849
 }
