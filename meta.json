@@ -3262,9 +3262,38 @@
    "headlines": 63,
    "ts": 1798234322,
    "action": "extended"
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'exploit': Crypto Wallet Luminite Detects Exploit Affecting FSwap Bridge, Suspends Cross-Chain Swaps - WEEX",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 0.44,
+      "range_vs_typical": 0.7,
+      "worst_1h_pct": -1.4,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 0.43,
+      "range_vs_typical": 0.7,
+      "worst_1h_pct": -1.71,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 61,
+   "ts": 1798249249,
+   "action": "extended"
   }
  ],
  "finished": true,
- "updated": 1798234322,
- "news_block_until": 1798255922
+ "updated": 1798249249,
+ "news_block_until": 1798270849
 }
