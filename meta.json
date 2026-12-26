@@ -3320,9 +3320,38 @@
    "headlines": 60,
    "ts": 1798273863,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'hackers': North Korea\u2019s Hackers Used American AI to Steal Faces, Files and Crypto - tovima.com",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.24,
+      "range_vs_typical": 0.7,
+      "worst_1h_pct": -1.21,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.14,
+      "range_vs_typical": 0.5,
+      "worst_1h_pct": -1.14,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 62,
+   "ts": 1798297988,
+   "action": null
   }
  ],
  "finished": true,
- "updated": 1798273863,
+ "updated": 1798297988,
  "news_block_until": 1798270849
 }
