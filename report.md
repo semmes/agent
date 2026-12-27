@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2026-12-27 05:04 EST. Simulated money only.
+Updated 2026-12-27 11:56 EST. Simulated money only.
 
 **Status:** 30-day paper run complete.
 
@@ -45,8 +45,8 @@ Updated 2026-12-27 05:04 EST. Simulated money only.
 
 ## Latest news checks
 
+- 12-27 11:56: low / neutral: No risk keywords in recent headlines [keywords]
 - 12-27 05:04: high / bearish (warning not confirmed by price): Keyword 'hack': Coinbase Christmas Day hack: Crypto exchange says hackers exploited platform bug to steal corporate funds - CNBC TV18 - LinkedIn [keywords]
 - 12-26 21:49: high / bearish (warning not confirmed by price): Keyword 'hackers': Crypto exchange Coinbase says hackers stole small amount of corporate cash in cyberattack - The Economic Times [keywords]
 - 12-26 18:35: high / bearish (warning not confirmed by price): Keyword 'hackers': Coinbase says hackers exploited bug to steal corporate cash - Reuters [keywords]
 - 12-26 14:39: high / bearish (warning not confirmed by price): Keyword 'hackers': North Korean hackers exploit AI in $400 million crypto theft - MedyaPress [keywords]
-- 12-26 10:13: high / bearish (warning not confirmed by price): Keyword 'hackers': North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - tovima.com [keywords]
