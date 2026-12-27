@@ -3407,9 +3407,38 @@
    "headlines": 61,
    "ts": 1798328107,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'hackers': Crypto exchange Coinbase says hackers stole small amount of corporate cash in cyberattack - The Economic Times",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.14,
+      "range_vs_typical": 0.8,
+      "worst_1h_pct": -0.52,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.15,
+      "range_vs_typical": 0.8,
+      "worst_1h_pct": -0.54,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 60,
+   "ts": 1798339782,
+   "action": null
   }
  ],
  "finished": true,
- "updated": 1798328107,
+ "updated": 1798339782,
  "news_block_until": 1798270849
 }
