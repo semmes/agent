@@ -3552,9 +3552,38 @@
    "headlines": 60,
    "ts": 1798421855,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'indicts': South Korea indicts crypto influencer EtherFather again over alleged $60K KIMCHI rug pull - Crypto News",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 0.79,
+      "range_vs_typical": 1.4,
+      "worst_1h_pct": -1.24,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 0.46,
+      "range_vs_typical": 0.8,
+      "worst_1h_pct": -1.52,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 69,
+   "ts": 1798450835,
+   "action": "started"
   }
  ],
  "finished": true,
- "updated": 1798421855,
- "news_block_until": 1798270849
+ "updated": 1798450835,
+ "news_block_until": 1798472435
 }
