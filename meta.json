@@ -3610,9 +3610,38 @@
    "headlines": 64,
    "ts": 1798490699,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'hackers': North Korea\u2019s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.06,
+      "range_vs_typical": 0.8,
+      "worst_1h_pct": -1.09,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 0.23,
+      "range_vs_typical": 0.7,
+      "worst_1h_pct": -0.81,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 62,
+   "ts": 1798515417,
+   "action": null
   }
  ],
  "finished": true,
- "updated": 1798490699,
+ "updated": 1798515417,
  "news_block_until": 1798472435
 }
