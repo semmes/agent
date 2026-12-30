@@ -3755,9 +3755,38 @@
    "headlines": 68,
    "ts": 1798619537,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'exploit': Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing - Bitcoin Magazine",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.4,
+      "range_vs_typical": 1.4,
+      "worst_1h_pct": -0.51,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.75,
+      "range_vs_typical": 1.8,
+      "worst_1h_pct": -0.83,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 71,
+   "ts": 1798648109,
+   "action": null
   }
  ],
  "finished": true,
- "updated": 1798619537,
+ "updated": 1798648109,
  "news_block_until": 1798472435
 }
