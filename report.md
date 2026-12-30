@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2026-12-30 11:28 EST. Simulated money only.
+Updated 2026-12-30 17:25 EST. Simulated money only.
 
 **Status:** 30-day paper run complete.
 
@@ -45,8 +45,8 @@ Updated 2026-12-30 11:28 EST. Simulated money only.
 
 ## Latest news checks
 
+- 12-30 17:25: high / bearish (warning not confirmed by price): Keyword 'hack': Bittensor co-founder pledges to repay users after $39M hack [keywords]
 - 12-30 11:28: high / bearish (warning not confirmed by price): Keyword 'exploit': Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing - Bitcoin Magazine [keywords]
 - 12-30 03:32: high / bearish (warning not confirmed by price): Keyword 'hacks': India wants crypto exchanges to fund protection against hacks and theft - Crypto News [keywords]
 - 12-29 20:17: high / bearish (warning not confirmed by price): Keyword 'hackers': How North Korea's Hackers Use Fake Jobs, Deepfakes and Malware to Steal Crypto - Briefs Finance [keywords]
 - 12-29 14:52: high / bearish (warning not confirmed by price): Keyword 'hacking': North Korea accused of stealing almost $7 billion of crypto assets in 2026 via ‘AI-powered hacking’ - Washington Examiner [keywords]
-- 12-29 06:37: high / bearish (warning not confirmed by price): Keyword 'hackers': North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ [keywords]

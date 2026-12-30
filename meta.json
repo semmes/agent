@@ -3784,9 +3784,38 @@
    "headlines": 71,
    "ts": 1798648109,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'hack': Bittensor co-founder pledges to repay users after $39M hack",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 2.72,
+      "range_vs_typical": 4.9,
+      "worst_1h_pct": -0.99,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 1.99,
+      "range_vs_typical": 3.2,
+      "worst_1h_pct": -1.17,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 71,
+   "ts": 1798669512,
+   "action": null
   }
  ],
  "finished": true,
- "updated": 1798648109,
+ "updated": 1798669512,
  "news_block_until": 1798472435
 }
