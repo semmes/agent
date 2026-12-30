@@ -3697,9 +3697,38 @@
    "headlines": 67,
    "ts": 1798573954,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'hackers': How North Korea's Hackers Use Fake Jobs, Deepfakes and Malware to Steal Crypto - Briefs Finance",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.11,
+      "range_vs_typical": 0.7,
+      "worst_1h_pct": -0.74,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.1,
+      "range_vs_typical": 0.8,
+      "worst_1h_pct": -0.86,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 67,
+   "ts": 1798593452,
+   "action": null
   }
  ],
  "finished": true,
- "updated": 1798573954,
+ "updated": 1798593452,
  "news_block_until": 1798472435
 }

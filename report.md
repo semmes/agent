@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2026-12-29 14:52 EST. Simulated money only.
+Updated 2026-12-29 20:17 EST. Simulated money only.
 
 **Status:** 30-day paper run complete.
 
@@ -45,8 +45,8 @@ Updated 2026-12-29 14:52 EST. Simulated money only.
 
 ## Latest news checks
 
+- 12-29 20:17: high / bearish (warning not confirmed by price): Keyword 'hackers': How North Korea's Hackers Use Fake Jobs, Deepfakes and Malware to Steal Crypto - Briefs Finance [keywords]
 - 12-29 14:52: high / bearish (warning not confirmed by price): Keyword 'hacking': North Korea accused of stealing almost $7 billion of crypto assets in 2026 via ‘AI-powered hacking’ - Washington Examiner [keywords]
 - 12-29 06:37: high / bearish (warning not confirmed by price): Keyword 'hackers': North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ [keywords]
 - 12-28 22:36: high / bearish (warning not confirmed by price): Keyword 'hackers': North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto - WSJ [keywords]
 - 12-28 15:44: high / bearish (warning not confirmed by price): Keyword 'hack': Coinbase hack part of $10 billion crypto theft surge in 2026 - American Banker [keywords]
-- 12-28 04:40: high / bearish (started a news block): Keyword 'indicts': South Korea indicts crypto influencer EtherFather again over alleged $60K KIMCHI rug pull - Crypto News [keywords]
