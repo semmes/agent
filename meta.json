@@ -3813,9 +3813,38 @@
    "headlines": 71,
    "ts": 1798669512,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'plunges': Bitcoin Plunges 45% in 2026, Nearing First Back-to-Back Annual Decline - bloomingbit",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": 0.31,
+      "range_vs_typical": 1.4,
+      "worst_1h_pct": -1.11,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": 0.44,
+      "range_vs_typical": 1.3,
+      "worst_1h_pct": -1.17,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 66,
+   "ts": 1798686005,
+   "action": null
   }
  ],
  "finished": true,
- "updated": 1798669512,
+ "updated": 1798686005,
  "news_block_until": 1798472435
 }
