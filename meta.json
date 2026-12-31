@@ -3871,9 +3871,38 @@
    "headlines": 66,
    "ts": 1798713339,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'hackers': Crypto hackers stole record $10B in 2026 as AI fears, rising rates weigh on Bitcoin - New York Post",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.04,
+      "range_vs_typical": 0.9,
+      "worst_1h_pct": -2.48,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.33,
+      "range_vs_typical": 1.0,
+      "worst_1h_pct": -2.7,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 68,
+   "ts": 1798740475,
+   "action": "started"
   }
  ],
  "finished": true,
- "updated": 1798713339,
- "news_block_until": 1798472435
+ "updated": 1798740475,
+ "news_block_until": 1798762075
 }

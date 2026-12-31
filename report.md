@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2026-12-31 05:35 EST. Simulated money only.
+Updated 2026-12-31 13:07 EST. Simulated money only.
 
 **Status:** 30-day paper run complete.
 
@@ -45,8 +45,8 @@ Updated 2026-12-31 05:35 EST. Simulated money only.
 
 ## Latest news checks
 
+- 12-31 13:07: high / bearish (started a news block): Keyword 'hackers': Crypto hackers stole record $10B in 2026 as AI fears, rising rates weigh on Bitcoin - New York Post [keywords]
 - 12-31 05:35: high / bearish (warning not confirmed by price): Keyword 'hack': Crypto Hack Losses Triple to $9.06B as Theft Tops $10B - shattered.io [keywords]
 - 12-30 22:00: high / bearish (warning not confirmed by price): Keyword 'plunges': Bitcoin Plunges 45% in 2026, Nearing First Back-to-Back Annual Decline - bloomingbit [keywords]
 - 12-30 17:25: high / bearish (warning not confirmed by price): Keyword 'hack': Bittensor co-founder pledges to repay users after $39M hack [keywords]
 - 12-30 11:28: high / bearish (warning not confirmed by price): Keyword 'exploit': Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing - Bitcoin Magazine [keywords]
-- 12-30 03:32: high / bearish (warning not confirmed by price): Keyword 'hacks': India wants crypto exchanges to fund protection against hacks and theft - Crypto News [keywords]
