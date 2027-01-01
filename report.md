@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2027-01-01 10:21 EST. Simulated money only.
+Updated 2027-01-01 16:48 EST. Simulated money only.
 
 **Status:** 30-day paper run complete.
 
@@ -45,8 +45,8 @@ Updated 2027-01-01 10:21 EST. Simulated money only.
 
 ## Latest news checks
 
+- 01-01 16:48: high / bearish (started a news block): Keyword 'hacks': Crypto Hacks Hit Record $9 Billion As AI Targets Small Projects - Forbes [keywords]
 - 01-01 10:21: high / bearish (warning not confirmed by price): Keyword 'plunged': 'I Buy Bitcoin on Every Floor,' Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin's Slide Weighed on MSTR - 24/7 Wall St. [keywords]
 - 01-01 01:36: high / bearish (warning not confirmed by price): Keyword 'exploited': CISA orders federal agencies to patch actively exploited HaloPSA flaw by January 3, 2027 - Crypto Briefing [keywords]
 - 12-31 18:51: high / bearish (extended a news block): Keyword 'hack': Man Faces Sentencing In $2.9M 'Remarkable And Chaotic' Crypto Laundering Hack - Patch [keywords]
 - 12-31 13:07: high / bearish (started a news block): Keyword 'hackers': Crypto hackers stole record $10B in 2026 as AI fears, rising rates weigh on Bitcoin - New York Post [keywords]
-- 12-31 05:35: high / bearish (warning not confirmed by price): Keyword 'hack': Crypto Hack Losses Triple to $9.06B as Theft Tops $10B - shattered.io [keywords]

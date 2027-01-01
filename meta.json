@@ -3987,9 +3987,38 @@
    "headlines": 64,
    "ts": 1798816901,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'hacks': Crypto Hacks Hit Record $9 Billion As AI Targets Small Projects - Forbes",
+   "warning": true,
+   "block": true,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": true,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -2.57,
+      "range_vs_typical": 5.0,
+      "worst_1h_pct": -2.57,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -2.5,
+      "range_vs_typical": 4.2,
+      "worst_1h_pct": -2.5,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 63,
+   "ts": 1798840124,
+   "action": "started"
   }
  ],
  "finished": true,
- "updated": 1798816901,
- "news_block_until": 1798782719
+ "updated": 1798840124,
+ "news_block_until": 1798861724
 }
