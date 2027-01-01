@@ -3958,9 +3958,38 @@
    "headlines": 60,
    "ts": 1798785365,
    "action": null
+  },
+  {
+   "risk": "high",
+   "direction": "bearish",
+   "reason": "Keyword 'plunged': 'I Buy Bitcoin on Every Floor,' Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin's Slide Weighed on MSTR - 24/7 Wall St.",
+   "warning": true,
+   "block": false,
+   "scorer": "keywords",
+   "market": {
+    "confirmed": false,
+    "computed": true,
+    "detail": {
+     "BTC-USD": {
+      "ret_1h_pct": -0.74,
+      "range_vs_typical": 2.4,
+      "worst_1h_pct": -1.19,
+      "hours_checked": 12.0
+     },
+     "ETH-USD": {
+      "ret_1h_pct": -0.24,
+      "range_vs_typical": 1.9,
+      "worst_1h_pct": -0.93,
+      "hours_checked": 12.0
+     }
+    }
+   },
+   "headlines": 64,
+   "ts": 1798816901,
+   "action": null
   }
  ],
  "finished": true,
- "updated": 1798785365,
+ "updated": 1798816901,
  "news_block_until": 1798782719
 }
